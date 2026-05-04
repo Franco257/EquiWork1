@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+:root {
+    --primary: #007285;
+    --primary-light: #e0f4f7;
+    --secondary: #f05a28;
+    --dark: #0f172a;
+    --gray: #64748b;
+    --light: #f8fafc;
+    --white: #ffffff;
+    --shadow: 0 20px 40px -10px rgba(0,0,0,0.1);
+    --radius: 30px;
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    color: var(--dark); 
+    line-height: 1.6; 
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%; background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo img { height: 50px; }
+
+nav a {
+    text-decoration: none; color: var(--gray); font-weight: 600;
+    margin-left: 30px; transition: var(--transition); font-size: 0.95rem;
+}
+
+nav a:hover, nav a.active { color: var(--primary); }
+
+.hero-page {
+    padding: 100px 8% 80px;
+    background: linear-gradient(135deg, var(--primary-light) 0%, #ffffff 100%);
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.container { padding: 80px 8%; }
+
+.grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px; margin-top: 40px;
+}
+
+.card {
+    background: var(--white); padding: 40px; border-radius: var(--radius);
+    box-shadow: var(--shadow); transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+.card:hover { transform: translateY(-10px); border-color: var(--primary); }
+
+.btn {
+    display: inline-block; padding: 16px 35px; background: var(--primary);
+    color: white; text-decoration: none; border-radius: 15px;
+    font-weight: 700; transition: var(--transition); border: none; cursor: pointer;
+}
+
+.btn:hover { background: var(--dark); transform: scale(1.05); }
+
+footer { padding: 60px 8%; text-align: center; background: var(--light); color: var(--gray); margin-top: 40px; border-radius: var(--radius) var(--radius) 0 0; }

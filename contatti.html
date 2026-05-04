@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti | EquiWork</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="logo.png" alt="EquiWork"></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="perche.html">Vision</a>
+            <a href="aziende.html">Aziende</a>
+            <a href="progetti.html">Per le Donne</a>
+            <a href="eventi.html">Eventi</a>
+            <a href="contatti.html" class="active">Contatti</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="card" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center; padding: 60px; min-height: 500px;">
+            
+            <div style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+                <div>
+                    <h2 style="color: var(--primary); font-size: 3rem; line-height: 1.1; margin-bottom: 20px;">Parliamo del tuo futuro.</h2>
+                    <p style="color: var(--gray); font-size: 1.1rem; margin-bottom: 40px;">
+                        Siamo pronti ad ascoltare la tua storia o a supportare la trasformazione della tua azienda.
+                    </p>
+                </div>
+
+                <div style="margin-top: 40px;">
+                    <img src="logo.png" alt="EquiWork Logo Grande" style="width: 220px; height: auto; opacity: 1; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.05));">
+                    <p style="margin-top: 15px; font-size: 0.9rem; color: var(--primary); font-weight: 600;">
+                        L'equità è un valore, non un'opzione.
+                    </p>
+                </div>
+            </div>
+
+            <form style="display: flex; flex-direction: column; gap: 20px; background: var(--light); padding: 40px; border-radius: 20px;">
+                <div style="display: grid; gap: 10px;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--dark);">Nome e Cognome</label>
+                    <input type="text" placeholder="Es. Maria Rossi" style="padding: 15px; border-radius: 12px; border: 1px solid #e2e8f0;">
+                </div>
+
+                <div style="display: grid; gap: 10px;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--dark);">Email Professionale</label>
+                    <input type="email" placeholder="nome@azienda.it" style="padding: 15px; border-radius: 12px; border: 1px solid #e2e8f0;">
+                </div>
+
+                <div style="display: grid; gap: 10px;">
+                    <label style="font-weight: 600; font-size: 0.9rem; color: var(--dark);">Messaggio</label>
+                    <textarea placeholder="Raccontaci brevemente di cosa hai bisogno..." rows="5" style="padding: 15px; border-radius: 12px; border: 1px solid #e2e8f0; font-family: inherit;"></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; justify-content: center; margin-top: 10px;">Invia Richiesta</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 EquiWork - Il talento non ha genere.</p>
+    </footer>
+</body>
+</html>
